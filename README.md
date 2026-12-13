@@ -29,3 +29,5 @@ For local use with Python 3.12, install `pip install -r requirements.txt pytest`
 Local and non-PPE runs bypass event charging. The dormant `filing-monitored` hook is designed for $0.003 per filing if configured separately on Apify. It checks the event limit before charging, uses an accession-based idempotency key and writes only after charge confirmation in PPE mode. Charging and dataset writes are separate operations. Review write failures before retrying a paid run.
 
 MIT licensed. Independent tool, unaffiliated with the SEC. For research only.
+
+Project homepage: https://rxlee123.github.io/
