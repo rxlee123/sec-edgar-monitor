@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC filings",
+  "properties": {
+    "filings": {
+      "type": "string",
+      "title": "Matching filings",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

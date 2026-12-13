@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-filings-monitor",
+  "title": "SEC EDGAR 8-K & Material Filings Monitor",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json"
+}

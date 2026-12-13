@@ -1,0 +1,66 @@
+{
+  "title": "SEC EDGAR 8-K & Material Filings Monitor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "tickers": {
+      "title": "Tickers",
+      "description": "SEC symbols. Provide tickers or CIKs.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      },
+      "prefill": [
+        "AAPL",
+        "MSFT",
+        "NVDA"
+      ]
+    },
+    "ciks": {
+      "title": "CIKs",
+      "description": "SEC company identifiers, with or without leading zeros.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "formTypes": {
+      "title": "Form types",
+      "description": "Exact forms. Clear for all forms.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      },
+      "prefill": [
+        "8-K",
+        "10-Q",
+        "10-K"
+      ]
+    },
+    "daysBack": {
+      "title": "Days back",
+      "type": "integer",
+      "description": "Calendar days including today UTC.",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 3650
+    },
+    "maxItems": {
+      "title": "Maximum filings",
+      "description": "Global result limit.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10000,
+      "default": 100
+    },
+    "keyword": {
+      "title": "Keyword",
+      "description": "Case insensitive filing metadata substring.",
+      "type": "string",
+      "editor": "textfield"
+    }
+  }
+}
