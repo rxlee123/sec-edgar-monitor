@@ -30,4 +30,4 @@ Local and non-PPE runs bypass event charging. The dormant `filing-monitored` hoo
 
 MIT licensed. Independent tool, unaffiliated with the SEC. For research only.
 
-Project homepage: https://rxlee123.github.io/
+[RannyX on Apify](https://apify.com/rannyx) · [Live data monitors](https://rxlee123.github.io/#apify) · [7-in-1 Developer Suite ($49)](https://rxlee3.gumroad.com/l/memccg)
